@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "Ckt+9kRL037n+7AzG5Bapxt5hmGlCHui0mN7LfFQ4+8=",
+  "Source": "TheaterTicketSystem.API",
+  "BasePath": "_content/TheaterTicketSystem.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

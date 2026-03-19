@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>TheaterTicketSystem</RootNamespace>
+    <AssemblyName>TheaterTicketSystem</AssemblyName>
+    <Nullable>enable</Nullable>
+    <StartupObject>Sub Main</StartupObject>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <FileEncoding>utf-8</FileEncoding>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Npgsql" Version="8.0.3" />
+    <PackageReference Include="System.Text.Json" Version="10.0.5" />
+  </ItemGroup>
+
+
+
+</Project>
